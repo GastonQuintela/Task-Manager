@@ -9,5 +9,4 @@ public class TamlApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(TamlApplication.class, args);
 	}
-
 }
