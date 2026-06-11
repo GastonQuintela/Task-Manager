@@ -7,8 +7,8 @@ import lombok.Data;
 public class UsersDTO {
     
     private Long id;
-    private String NickName;
-    private String Email;
-    private Integer Rol;
-    private String UserPassword;
+    private String nickName;
+    private String email;
+    private Integer rol;
+    private String userPassword;
 }

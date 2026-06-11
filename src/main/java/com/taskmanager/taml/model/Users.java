@@ -20,12 +20,12 @@ public class Users {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    private String NickName;
-    private String Email;
-    private Integer Rol;
-    private String UserPassword;
+    private String nickname;
+    private String email;
+    private Integer rol;
+    private String user_password;
 
-    @OneToMany(mappedBy = "UserId")
+    @OneToMany(mappedBy = "user_id")
     private List<Panel> panels = new ArrayList<>();
 
 }

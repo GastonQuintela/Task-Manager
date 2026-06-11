@@ -19,12 +19,13 @@ public class Panel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    private String PanelName;
-    private String PanelDescription;
-    // private Long UserId;
+
+    private String panel_name;
+
+    private String panel_description;
 
     @ManyToOne
-    private Users UserId;
+    private Users user_id;
 
     @OneToMany(mappedBy = "panelId")
     private List<Task> tasks = new ArrayList<>();

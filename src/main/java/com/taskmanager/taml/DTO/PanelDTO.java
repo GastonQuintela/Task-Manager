@@ -7,7 +7,7 @@ import lombok.Data;
 public class PanelDTO {
 
     private Long id;
-    private String PanelName;
-    private String PanelDescription;
+    private String panelName;
+    private String panelDescription;
 
 }

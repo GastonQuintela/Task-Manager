@@ -6,6 +6,7 @@ import com.taskmanager.taml.DTO.UsersDTO;
 import com.taskmanager.taml.model.Task;
 import com.taskmanager.taml.model.Panel;
 import com.taskmanager.taml.model.Users;
+import org.springframework.boot.jackson.autoconfigure.JacksonProperties.Json;
 
 public class Mapper{
 
@@ -28,18 +29,19 @@ public class Mapper{
     public static UsersDTO toDto(Users users){
         return UsersDTO.builder()
         .id(users.getId())
-        .NickName(users.getNickName())
-        .Email(users.getEmail())
-        .Rol(users.getRol())
-        .UserPassword(users.getUserPassword())
+        .nickName(users.getNickname())
+        .email(users.getEmail())
+        .rol(users.getRol())
+        .userPassword(users.getUser_password())
         .build();
     }
 
     public static PanelDTO toDto(Panel panel){
         return PanelDTO.builder()
         .id(panel.getId())
-        .PanelName(panel.getPanelName())
-        .PanelDescription(panel.getPanelDescription())
+        .panelName(panel.getPanel_name())
+        .panelDescription(panel.getPanel_description())
         .build();
     }
+
 }
